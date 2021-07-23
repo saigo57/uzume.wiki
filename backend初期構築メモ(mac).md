@@ -11,7 +11,6 @@ $ brew install glide
 $ brew install direnv
 ```
 
-## TODO:.envrcについての記載
 ~/.bashrcなどに以下を追記する(エディタやシェルは各自変更)
 ```
 export EDITOR=vim
