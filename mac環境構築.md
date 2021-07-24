@@ -2,8 +2,10 @@
 ```
 $ https://github.com/Saigo1997/uzume.git
 ```
+# homebrewインストール
+http://brew.sh/index_ja.html にあるスクリプトを実行する。
 
-# backend
+# ■backend
 ## goをインストール
 ```
 $ brew install --HEAD goenv　# こうしないと古いgoenvが入る
@@ -40,8 +42,33 @@ $ go run server.go
 ```
 これでサーバーが起動します。
 
-## 参考サイト
+## backend参考サイト
 https://qiita.com/yamatmoo/items/6133595fec3687c89ca0
 https://deeeet.com/writing/2014/05/19/gox/
 https://qiita.com/Syoitu/items/f221b52231703cebe8ff
 https://qiita.com/hidetoshi-tsubaki/items/a4dc67181c7b5f8555a1
+
+# ■frontend
+## npm(node.js)をインストール
+```
+$ brew install nodebrew
+$ nodebrew setup
+$ nodebrew install-binary v16.5.0
+$ nodebrew use v16.5.0
+```
+
+## Electron, Typescript, Reactなどをインストール
+```
+$ cd frontend
+$ npm install
+```
+
+## 実行テスト
+```
+$ npm start
+```
+
+## ビルドする
+```
+$ node ./scripts/build.js
+```
