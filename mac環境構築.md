@@ -60,7 +60,7 @@ $ nodebrew use v16.5.0
 ## Electron, Typescript, Reactなどをインストール
 ```
 $ cd frontend
-$ npm install
+$ npm ci
 ```
 
 ## 実行テスト
