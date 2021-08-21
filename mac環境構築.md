@@ -42,6 +42,11 @@ $ go run server.go
 ```
 これでサーバーが起動します。
 
+## API仕様書関連をインストール
+```
+$ npm install -g aglio
+```
+
 ## backend参考サイト
 https://qiita.com/yamatmoo/items/6133595fec3687c89ca0
 https://deeeet.com/writing/2014/05/19/gox/
