@@ -37,8 +37,8 @@ $ direnv allow　　　　　　#　.envrcをロード
 ## webフレームワークechoをインストール
 ```
 $ cd ./backend
-$ go get github.com/labstack/echo/v4
-$ go run server.go
+$ go mod tidy
+$ go run main.go
 ```
 これでサーバーが起動します。
 
