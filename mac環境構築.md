@@ -38,9 +38,10 @@ $ direnv allow　　　　　　#　.envrcをロード
 ```
 $ cd ./backend
 $ go mod download
-$ go run main.go
+$ air
 ```
 これでサーバーが起動します。
+airを使うとホットリロードができます。ホットリロードはありませんが`go run main.go`でも起動できます。
 
 ## API仕様書関連をインストール
 ```
