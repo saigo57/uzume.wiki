@@ -1,7 +1,7 @@
 Welcome to the uzume wiki!
 
 ## 手順書
-[APIドキュメント(API Blueprint)](https://github.com/Saigo1997/uzume/wiki/API%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88(API-Blueprint))
+[APIドキュメント(API Blueprint)](https://github.com/Saigo1997/uzume/wiki/API%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88(API-Blueprint))  
 [Goの自動テスト](https://github.com/Saigo1997/uzume/wiki/Go%E3%81%AE%E8%87%AA%E5%8B%95%E3%83%86%E3%82%B9%E3%83%88)
 
 ## 開発ルール
