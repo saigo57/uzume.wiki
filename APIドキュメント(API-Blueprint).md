@@ -13,6 +13,7 @@ $ backend/blueprint/bin/converter.sh
 ```
 
 ## ローカルで確認する方法
+下記のコマンドでwebサーバーが立ち上がる
 ```
 $ aglio -i xxxxxxx.md -s
 ```
