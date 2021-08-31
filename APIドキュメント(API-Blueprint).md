@@ -9,7 +9,7 @@ https://qiita.com/oskamathis/items/c374138635eb0012b119
 
 ## 変換方法
 ```
-$ backend/blueprint/bin/converter.sh
+$ ./backend/blueprint/bin/converter.sh
 ```
 
 ## ローカルで確認する方法
