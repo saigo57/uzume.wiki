@@ -7,7 +7,8 @@
 [シナリオ一覧](https://github.com/Saigo1997/uzume/wiki/%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E4%B8%80%E8%A6%A7)<br>
 ## 手順書
 [APIドキュメント(API Blueprint)](https://github.com/Saigo1997/uzume/wiki/API%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88(API-Blueprint))  
-[Goの自動テスト](https://github.com/Saigo1997/uzume/wiki/Go%E3%81%AE%E8%87%AA%E5%8B%95%E3%83%86%E3%82%B9%E3%83%88)
+[Goの自動テスト](https://github.com/Saigo1997/uzume/wiki/Go%E3%81%AE%E8%87%AA%E5%8B%95%E3%83%86%E3%82%B9%E3%83%88)<br>
+[APIドキュメント](https://saigo1997.github.io/uzume/api/v1/)
 
 ### 環境構築
 [mac環境構築](https://github.com/Saigo1997/uzume/wiki/mac%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)  
