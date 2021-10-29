@@ -25,3 +25,20 @@ ok      uzume_backend/api       0.162s
 ```
 $ go test -v ./...
 ```
+
+## カバレッジを計測
+```
+$ go test -cover ./...
+```
+
+どこがテストできていないかを表示
+```
+# 中間ファイル作成
+$ go test -cover ./... -coverprofile=cover.out
+
+# 中間ファイルからhtml生成
+$ go tool cover -html=cover.out -o cover.html
+
+# cover.htmlを開く
+$ open cover.html
+```
