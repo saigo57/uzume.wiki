@@ -1,6 +1,7 @@
 XSS対策で`contextBridge`という手法を使用する。
 ### 運用方法
-* `frontend/src/preload.ts`にAPIとして通信用メソッドのラッパーを実装する。
+* `frontend/src/preload.ts`にAPIとして通信用メソッドのラッパーを実装する。  
+  `ipcRenderer.hoge`を使いたくなったときに追加していく
 ```typescript
 import { ipcRenderer, contextBridge } from 'electron';
  
