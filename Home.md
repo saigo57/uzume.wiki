@@ -9,7 +9,9 @@
 
 ## 手順書
 [Goの自動テスト](https://github.com/Saigo1997/uzume/wiki/Go%E3%81%AE%E8%87%AA%E5%8B%95%E3%83%86%E3%82%B9%E3%83%88)<br>
-[APIドキュメント(API Blueprint)](https://github.com/Saigo1997/uzume/wiki/API%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88(API-Blueprint))  
+[APIドキュメント(API Blueprint)](https://github.com/Saigo1997/uzume/wiki/API%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88(API-Blueprint))<br>
+[Electronプロセス間通信](https://github.com/Saigo1997/uzume/wiki/Electron%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9%E9%96%93%E9%80%9A%E4%BF%A1)<br>
+
 
 ### 環境構築
 [mac環境構築](https://github.com/Saigo1997/uzume/wiki/mac%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)<br>
@@ -17,4 +19,4 @@
 
 ## 開発ルール
 [ブランチ戦略](https://github.com/Saigo1997/uzume/wiki/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E6%88%A6%E7%95%A5)<br>
-[Electronプロセス間通信](https://github.com/Saigo1997/uzume/wiki/Electron%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9%E9%96%93%E9%80%9A%E4%BF%A1)<br>
+[TypeScriptコーディング規約](https://typescript-jp.gitbook.io/deep-dive/styleguide)<br>
