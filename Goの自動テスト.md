@@ -42,3 +42,10 @@ $ go tool cover -html=cover.out -o cover.html
 # cover.htmlを開く
 $ open cover.html
 ```
+
+# テストファイル削除
+goのテストはmoduleごとに並列で走るため、1ケース終わるごとにフォルダを削除すると各moduleが作成したファイルをお互いが消してしまい、テストが通ったり通らなかったりする。  
+対策として、各ケースはuuidディレクトリ下でテストを行い。別途下記shell scriptで削除する。
+```
+$ ./test_dir_delete.sh 
+```
