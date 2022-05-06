@@ -11,7 +11,6 @@
 
 ## 手順書
 [[Electron自動テスト]]<br>
-[APIドキュメント(API Blueprint)](https://github.com/Saigo1997/uzume/wiki/API%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88(API-Blueprint))<br>
 [Electronプロセス間通信](https://github.com/Saigo1997/uzume/wiki/Electron%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9%E9%96%93%E9%80%9A%E4%BF%A1)<br>
 [リリース手順](https://github.com/Saigo1997/uzume/wiki/%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E6%89%8B%E9%A0%86)
 
