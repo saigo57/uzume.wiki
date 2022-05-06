@@ -6,7 +6,6 @@
 [実装機能](https://github.com/Saigo1997/uzume/wiki/%E5%AE%9F%E8%A3%85%E6%A9%9F%E8%83%BD)<br>
 [シナリオ一覧](https://github.com/Saigo1997/uzume/wiki/%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E4%B8%80%E8%A6%A7)<br>
 [APIドキュメント](https://saigo1997.github.io/uzume-backend/api/v1/)  
-[[インフラ]]  
 [[バージョンの付け方]]  
 [[テストケース]]
 
