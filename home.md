@@ -10,7 +10,7 @@
 
 ### 環境構築
 [mac環境構築](https://github.com/Saigo1997/uzume/wiki/mac%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)<br>
-[win環境構築(まだない)](#)<br>
+[[win環境構築]]
 
 # uzume frontend wiki
 
